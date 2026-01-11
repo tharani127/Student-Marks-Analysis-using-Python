@@ -1,2 +1,25 @@
-# Student-Marks-Analysis-using-Python
-Developed a Python-based data analysis project to evaluate student academic performance  Calculated average marks, highest scorer, lowest scorer, and class average  Implemented pass/fail classification based on defined cutoff  Visualized student performance using bar charts
+Student Marks Analysis using Python
+
+## Project Overview
+This project analyzes student academic performance using Python. It calculates key statistics and visualizes results to understand student outcomes.
+
+## Features
+- Calculate average, highest, and lowest marks
+- Pass/Fail classification based on cutoff
+- Performance visualization using bar charts
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+
+## Dataset
+Student marks dataset in CSV format.
+
+## Outcome
+Helps in evaluating student performance and identifying academic trends.
+
+## Author
+Tharani Veeraraghavan
+
